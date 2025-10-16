@@ -13,7 +13,7 @@ hideInToc: true
 
 <div class="pt-12">
   <span @click="next" class="px-2 p-1 rounded cursor-pointer hover:bg-white hover:bg-opacity-10">
-    Press Space for next page <carbon:arrow-right class="inline"/>
+    Press <kbd>Espace</kbd> for next page <carbon:arrow-right class="inline"/>
   </span>
 </div>
 
